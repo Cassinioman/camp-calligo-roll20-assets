@@ -1,0 +1,19 @@
+Camp Cryptid Merit Badge Asset Pack Audit
+=========================================
+Camp Cryptid source: v128
+Badge count: 137
+Unique badge keys: 137
+Unique GitHub filenames: 137
+Suggested destination: assets/merit-badges/
+Source repository: https://github.com/jbyerline/BSA-Meritbadge-SVGs
+Source commit pinned in download URLs: 5b54e186d76192a008099a6378b7180847475235
+
+Known display/source naming aliases handled: 6
+ - Archeology -> Archaeology.svg
+ - Communication -> Communications.svg
+ - Disability Awareness -> DisabilitiesAwareness.svg
+ - Health Care Professions -> HealthcareProfessions.svg
+ - Mammal Studies -> MammalStudy.svg
+ - Railroad -> Railroading.svg
+
+NOTE: This environment could verify the repository mappings but could not directly materialize GitHub SVG binaries into the sandbox. The included download scripts/workflow fetch the actual SVGs from pinned raw.githubusercontent.com URLs.
